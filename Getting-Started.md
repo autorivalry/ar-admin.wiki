@@ -42,6 +42,8 @@ $ npm install
 
 You are ready to rock and roll. Fire up the server in your local environment. We use `gulp` to manage build processes. 
 
+### Common Errors
+
 ```Shell
 $ gulp
 [13:21:42] Using gulpfile ~/Sites/ar-render/gulpfile.js
@@ -55,9 +57,21 @@ $ gulp
 [13:21:42] [nodemon] starting `node bin/www`
 [13:21:43] /Users/jordan/Sites/ar-render reloaded.
 ```
-**Common errors:**
 
- Error: server in use. This error occurs on `ar-render` when you already have another instance of `ar-render` running on `localhost`. Shut down the other instance of the server and try again. 
+#### NPM Errors
+
+```Shell
+$ npm install
+```
+
+#### Gulp Errors
+```Shell
+$ gulp
+```
+
+**Error: server in use.**
+
+This error occurs on `ar-render` when you already have another instance of `ar-render` running on `localhost`. Shut down the other instance of the server and try again. 
 
 Looks like:
 ```Shell
@@ -70,12 +84,6 @@ Looks like:
 ... Uhoh. Got error listen EADDRINUSE ...
 Error: listen EADDRINUSE
 ```
-
-
-
-* See [global requirements](#global-requirements)
-
-###
 
 ## Public
 
