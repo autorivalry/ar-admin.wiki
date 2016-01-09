@@ -51,7 +51,7 @@ To https://github.com/autorivalry/ar-render
 $ hub pull-request
 ```
 
-```Pico
+```vim
 resolves #16 An Example Issue
 
 # Requesting a pull to autorivalry:master from autorivalry:16_docs
@@ -61,7 +61,6 @@ resolves #16 An Example Issue
 ~
 ~
 ~
-~
-~
+-- INSERT --
 ```
 
