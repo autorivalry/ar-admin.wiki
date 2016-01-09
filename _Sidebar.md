@@ -1,0 +1,7 @@
+- Home
+- Stack Arch & Tech
+- Getting Started
+  - Admin
+  - Render
+  - Public
+- Contributing
