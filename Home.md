@@ -1,6 +1,6 @@
 Welcome to the Auto Rivalry wiki!
 
-Table of Contents:
+## Table of Contents:
 
 - [Stack Arch & Tech](#coming-soon)
 - [Getting Started](Getting-Started)
