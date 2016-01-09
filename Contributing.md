@@ -8,7 +8,7 @@ All contributions should be made on their own branch. No issues should ever be c
 
 
 Create a new branch, referencing the issue that you are working on. Format the branch name like `{{ issue number }}_{{ description }}`. The description doesn't need to match the issue title ("An Example Issue"). For example:
-```shell
+```ShellSession
 $: git checkout -b 16_ex_issue
 Switched to a new branch '16_docs'
 $: 
