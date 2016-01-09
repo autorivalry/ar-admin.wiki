@@ -54,6 +54,8 @@ $ gulp
 [13:21:43] /Users/jordan/Sites/ar-render reloaded.
 ```
 
+##### [You are all ready to begin contributing!]()
+
 #### NPM Errors
 
 ```Shell
