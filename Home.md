@@ -4,7 +4,7 @@ Table of Contents:
 
 - [Stack Arch & Tech](#coming-soon)
 - [Getting Started](Getting-Started)
-  - [Admin](#)
-  - [Render](#)
-  - [Public](#)
-- [Contributing](#)
+  - [Admin](Getting-Started#Admin)
+  - [Render](Getting-Started#Render)
+  - [Public](Getting-Started#Public)
+- [Contributing](Contributing)
