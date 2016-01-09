@@ -3,5 +3,7 @@
 - [Getting Started](Getting-Started)
   - [Admin](Getting-Started#admin)
   - [Render](Getting-Started#render)
+    - [Requirements](Getting-Started#requirements)
+    - [Getting Started]()
   - [Public](Getting-Started#public)
 - [Contributing](Contributing)
