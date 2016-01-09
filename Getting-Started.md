@@ -14,6 +14,8 @@ The Auto Rivalry Render application is the public-facing application that render
 - global requirements*
 ```
 
+### Getting Started
+
 Start like a normal GitHub project. `$ cd` into your working directory, and clone the repo. 
 
 ```Shell
