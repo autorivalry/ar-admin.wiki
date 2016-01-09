@@ -1,4 +1,3 @@
-# Getting Started
 ## Admin
 
 Admin getting started guide.
