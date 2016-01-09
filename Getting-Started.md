@@ -37,8 +37,6 @@ $ cd ar-render
 $ npm install
 \|/|\|/...
 ```
-**Common errors:** (edit here with common errors to help contributors in the future!)
- - `error`
 
 You are ready to rock and roll. Fire up the server in your local environment. We use `gulp` to manage build processes. 
 
