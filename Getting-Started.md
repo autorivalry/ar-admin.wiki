@@ -1,8 +1,9 @@
-# Admin
+# Getting Started
+## Admin
 
 Admin getting started guide.
 
-# Render 
+### Render 
 
 Render getting started guide. 
 
