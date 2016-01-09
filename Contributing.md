@@ -1,4 +1,3 @@
-# Contributing
 
 We use [waffle.io](https://waffle.io/) to manage process, spec and workflow. It is easy to get up and running with waffle to request features, spec features, or to contribute yourself. Getting started is easy, if you follow some key steps. 
 
