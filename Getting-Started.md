@@ -8,10 +8,9 @@ The Auto Rivalry Render application is the public-facing application that render
 
 ### Requirements
 
-```
-- node
+- [nodejs](https://nodejs.org/)
 - global requirements*
-```
+
 
 ### Getting Started
 
