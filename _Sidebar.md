@@ -4,6 +4,7 @@
   - [Admin](Getting-Started#admin)
   - [Render](Getting-Started#render)
     - [Requirements](Getting-Started#requirements)
-    - [Getting Started]()
+    - [Getting Started](Getting-Started#getting-started-1)
+    - [Common Errors](Getting-Started#getting-started-1)
   - [Public](Getting-Started#public)
 - [Contributing](Contributing)
