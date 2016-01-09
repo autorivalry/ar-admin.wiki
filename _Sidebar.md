@@ -1,4 +1,4 @@
-- [Home](/)
+- [Home](/autorivalry/ar-admin/wiki)
 - [Stack Arch & Tech](#coming-soon)
 - [Getting Started](Getting-Started)
   - [Admin](Getting-Started#admin)
