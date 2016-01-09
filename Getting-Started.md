@@ -7,6 +7,6 @@ Admin getting started guide.
 
 Render getting started guide. 
 
-# Public
+## Public
 
 Public getting started guide. 
