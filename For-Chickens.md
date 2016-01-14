@@ -62,4 +62,14 @@ Cards also have a lot of metadata associated with them, like who is doing the wo
 
 _As a `type of user` I `want/need` `feature or bug`_
 
-#### 
+## GitHub
+
+## To Do
+
+- [ ] Read Chickens & Pigs Anecdote
+- [ ] Read Design Thinking Wikipedia Article
+- [ ] Read Lean Startup Wikipedia Article
+- [ ] Create a GitHub Account
+- [ ] Subscribe to the [ar-public]() waffle board. 
+- [ ] Ask (at least) 1 question to clarify something that doesn't make sense on an open issue
+- [ ] Create (at least) 1 GitHub issue using Waffle, and tag @jordanskole
