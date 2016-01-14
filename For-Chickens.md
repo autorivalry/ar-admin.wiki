@@ -11,6 +11,6 @@
 
 > The Chicken responds: "How about 'ham-n-eggs'?"
 
-> The Pig thinks for a moment and says: "No thanks. I'd be committed, but you'd only be involved."
+> The Pig thinks for a moment and says: "So you will contribute, but I'll be committed?"
 
 ~ [Chicken & The Pig Fable. Please **read more**.](http://www.agilejedi.com/chickenandpig)
