@@ -72,4 +72,4 @@ _As a `type of user` I `want/need` `feature or bug`_
 - [ ] Create a GitHub Account
 - [ ] Subscribe to the [ar-public]() waffle board. 
 - [ ] Ask (at least) 1 question to clarify something that doesn't make sense on an open issue
-- [ ] Create (at least) 1 GitHub issue using Waffle, and tag @jordanskole
+- [ ] Create (at least) 1 GitHub issue (for a real feature request) using Waffle, and tag @jordanskole
