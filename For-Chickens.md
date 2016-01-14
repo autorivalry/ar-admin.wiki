@@ -5,7 +5,6 @@
 
 
 > A Pig and a Chicken are walking down the road.
-
 > The Chicken says: "Hey Pig, I was thinking we should open a restaurant!"
 
 > Pig replies: "Hm, maybe, what would we call it?"
