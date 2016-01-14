@@ -1,4 +1,5 @@
 - [**Home**](/autorivalry/ar-admin/wiki)
+- [**For Chickens**](For-Chickens)
 - [**Stack Arch & Tech**](#coming-soon)
 - [**Getting Started**](Getting-Started)
   - [**Admin**](Getting-Started#admin)
