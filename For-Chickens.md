@@ -42,13 +42,13 @@ It uses a Kanban style of organization to display this information. If you have 
 
 ~ [Wikipedia](https://en.wikipedia.org/wiki/Kanban)
 
-### How to Use Waffle
+### How to Use Waffle To...
 
-#### Login
+#### ...Login
 
 Waffle uses GitHub OAuth to login. That means that you will need a GitHub account in order to login. 
 
-#### Understand Information
+#### ...Understand Information
 
 Waffle is a grid of cards, organized in columns and rows. A card is an issue (a feature or bug) that needs to be resolved. 
 
@@ -58,7 +58,7 @@ If a card is "In Progress" it is being worked on.
 
 Cards also have a lot of metadata associated with them, like who is doing the work, how long it will take, and what type of work is it. 
 
-#### Create an Issue
+#### ...Create an Issue
 
 _As a `type of user` I `want/need` `feature or bug`_
 
