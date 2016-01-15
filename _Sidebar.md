@@ -1,6 +1,6 @@
 - [**Home**](/autorivalry/ar-admin/wiki)
 - [**For Chickens**](For-Chickens)
-- [**Stack Arch & Tech**](#coming-soon)
+- [**Stack Arch & Tech**](http://jordanskole.github.io/presentation_GDG_011216/#/)
 - [**Getting Started**](Getting-Started)
   - [**Admin**](Getting-Started#admin)
   - [**Render**](Getting-Started#render)
