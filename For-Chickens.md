@@ -6,7 +6,7 @@ The Pig thinks for a moment and says: _"So you will contribute, but I'll be comm
 
 ~ [Chicken & The Pig Fable. Please **read more**.](http://www.agilejedi.com/chickenandpig)
 
-**!!! ATTN: Chickens and Pigs are a spectrum, with a [big chicken](https://i.ytimg.com/vi/ca10BuVvWxQ/hqdefault.jpg) on one side, and a pig on the other.** In-between you are a "picken" which is praise for a chicken that is trying really hard to pick things up on their own. This is a big complement.  
+**!!! ATTN: Chickens and Pigs are on either end of a spectrum, with a chicken on one side, and a pig on the other.** In-between you are a "picken" which is praise for a chicken that is trying really hard to pick things up on their own. This is a big complement.  
 
 **Product management** is an organizational lifecycle function within a company dealing with the planning, forecasting, and production, or marketing of a product or products at all stages of the product lifecycle.
 
