@@ -94,12 +94,19 @@ That is because there are many ways to accomplish the same objective, and not al
 
 ## GitHub
 
+Coming soon...
+
+## Slack
+
+Coming soon...
+
 ## To Do
 
-- [ ] Read Chickens & Pigs Anecdote
-- [ ] Read Design Thinking Wikipedia Article
-- [ ] Read Lean Startup Wikipedia Article
-- [ ] Create a GitHub Account
-- [ ] Subscribe to the [ar-public]() waffle board. 
+- [ ] Read [Chickens & Pigs Anecdote](http://www.agilejedi.com/chickenandpig)
+- [ ] Read [Design Thinking Wikipedia Article](https://en.wikipedia.org/wiki/Design_thinking)
+- [ ] Read [Lean Startup Wikipedia Article](https://en.wikipedia.org/wiki/Lean_startup)
+- [ ] Create a [GitHub Account](https://github.com/join)
+- [ ] Subscribe to the [ar-admin](https://waffle.io/autorivalry/ar-admin/join) waffle board
+- [ ] Subscribe to the [ar-render](https://waffle.io/autorivalry/ar-render/join) waffle board
 - [ ] Ask (at least) 1 question to clarify something that doesn't make sense on an open issue
 - [ ] Create (at least) 1 GitHub issue (for a real feature request) using Waffle, and tag @jordanskole
