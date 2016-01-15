@@ -76,7 +76,7 @@ Issues have some meta data associated with them as well. Issues always should ha
 
 **Comments:** Sometimes more information might be needed in order to properly complete an issue. If this is the case, then discussion should take place **as it relates to only that issue** in the comments of that issue. Once the scope of the issue is clearly understood (it has been "spec"-ed) then it can move into the "Ready" column. 
 
-**!! ATTN: It is _completely_ appropriate, for a chicken to leave a comment in an issue requesting more clarity.** Sometimes pigs, in an attempt to work very quickly, create issues in "shorthand." This can create some of the opaqueness we are attempting to avoid. 
+**!! ATTN: It is _completely_ appropriate to leave a comment in an issue requesting more clarity.** Sometimes pigs, in an attempt to work very quickly, create issues in "shorthand." This can create some of the opaqueness we are attempting to avoid. 
 
 **Milestones:** Issues by nature, should be kept small, so that all chickens (stakeholders) can stay up to date on progress forward. If an issue takes 8 hours or more, it should be considered a Milestone, and broken up into several smaller issues.
 
