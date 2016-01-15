@@ -102,6 +102,7 @@ Coming soon...
 
 ## To Do
 
+- [ ] Read [Maker's Schedule, Manager's Schedule](http://www.paulgraham.com/makersschedule.html)
 - [ ] Read [Chickens & Pigs Anecdote](http://www.agilejedi.com/chickenandpig)
 - [ ] Read [Design Thinking Wikipedia Article](https://en.wikipedia.org/wiki/Design_thinking)
 - [ ] Read [Lean Startup Wikipedia Article](https://en.wikipedia.org/wiki/Lean_startup)
