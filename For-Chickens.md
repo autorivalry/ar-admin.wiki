@@ -8,7 +8,7 @@ The Pig thinks for a moment and says: _"So you will contribute, but I'll be comm
 
 On Agile projects the term Pig has come to describe all the developers, designers and testers who commit to the actual work. The term Chicken is applied to everyone else who make intellectual contributions but do not commit to any work.
 
-**!!! ATTN: Chickens and Pigs are on either end of a spectrum, with a chicken on one side, and a pig on the other.** In-between you are a "picken" which is praise for a chicken that is trying really hard to pick things up on their own. This is a big complement.  
+**!!! ATTN: Chickens and Pigs are on either end of a spectrum, with a chicken on one side, and a pig on the other.** In-between you are a "picken." 
 
 **Product management** is an organizational lifecycle function within a company dealing with the planning, forecasting, and production, or marketing of a product or products at all stages of the product lifecycle.
 
