@@ -6,6 +6,8 @@ The Pig thinks for a moment and says: _"So you will contribute, but I'll be comm
 
 ~ [Chicken & The Pig Fable. Please **read more**.](http://www.agilejedi.com/chickenandpig)
 
+**!!! ATTN: Chickens and Pigs are a spectrum, with a [big chicken](https://i.ytimg.com/vi/ca10BuVvWxQ/hqdefault.jpg) on one side, and a pig on the other.** In-between you are a "picken" which is praise for a chicken that is trying really hard to pick things up on their own. This is a big complement.  
+
 **Product management** is an organizational lifecycle function within a company dealing with the planning, forecasting, and production, or marketing of a product or products at all stages of the product lifecycle.
 
 Or in other words, product management is the process of prioritizing scare resources to satisfy the unlimited wants of an organization and it's clients. 
@@ -64,7 +66,27 @@ Cards also have a lot of metadata associated with them, like who is doing the wo
 
 #### ...Create an Issue
 
-_As a `type of user` I (want/need) `feature or bug`_
+"Issues" are small features/bugs that need to be worked on, to keep stakeholders happy. You can think of them as "work orders." This could mean that something is broken and needs to be fixed (label `type: bug`) or it could be a feature that we need to roll out (label `type: enhancement`).
+
+Issues have some meta data associated with them as well. Issues always should have Labels, sometimes belong to Milestones, and sometimes have Comments.
+
+**Labels:** There are a few special `status: ` labels. These labels are special, because they are automatically applied based on the Waffle column an Issue is currently in. 
+
+**Comments:** Sometimes more information might be needed in order to properly complete an issue. If this is the case, then discussion should take place **as it relates to only that issue** in the comments of that issue. Once the scope of the issue is clearly understood (it has been "spec"-ed) then it can move into the "Ready" column. 
+
+**!! ATTN: It is _completely_ appropriate, for a chicken to leave a comment in an issue requesting more clarity.** Sometimes pigs, in an attempt to work very quickly, create issues in "shorthand." That can create some of the opaqueness we are attempting to avoid. 
+
+**Milestones:** Issues by nature, should be kept small, so that all chickens (stakeholders) can stay up to date on progress forward. If an issue takes 8 hours or more, it should be considered a Milestone, and broken up into several smaller issues.
+
+Milestones also may relate to a chronological event, like a meeting with a `user: client`. In order to plan for that meeting, it is helpful to scope how many "work-hours" are available prior to that meeting, and use that to allocate those hours towards the issues one can "afford." 
+
+Consider the following example: _There is likely only 18 hours MAX (not sustained week over week. Only for special occasions) available for work in a week. There are 4 issues, each "spec"-ed, with 6-hour time estimates each. That means that you can only afford to complete 3 issues prior to the meeting next week._
+
+**Titles:** All issues, especially from chickens, need to be created using the following format:
+
+_As a `type of user` I (want/need) to accomplish `objective`_
+
+That is because there are many ways to accomplish the same objective, and not all of them have the same cost. If people didn't realize this, then we would have 300 horse carriages, instead of 300 hp cars. 
 
 ## GitHub
 
