@@ -52,15 +52,17 @@ Waffle uses GitHub OAuth to login. That means that you will need a GitHub accoun
 
 Waffle is a grid of cards, organized in columns and rows. A card is an issue (a feature or bug) that needs to be resolved. 
 
-Cards move in their columns from left to right, as they are being worked on. They move from "Backlog" to "Ready" to "In Progress" to "Done".
+Cards move from column to column, as they are being worked on. They move from right to left starting at "Backlog" to "Ready" to "In Progress" to "Done".
 
-If a card is "In Progress" it is being worked on. 
+!! If a card is "In Progress" it is being worked on. 
+
+![Waffle Cards](http://i.imgur.com/Cw1xZkx.png)
 
 Cards also have a lot of metadata associated with them, like who is doing the work, how long it will take, and what type of work is it. 
 
 #### ...Create an Issue
 
-_As a `type of user` I `want/need` `feature or bug`_
+_As a `type of user` I (want/need) `feature or bug`_
 
 ## GitHub
 
