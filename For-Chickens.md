@@ -60,7 +60,7 @@ Cards move from column to column, as they are being worked on. They move from ri
 
 **!! If a card is "In Progress" it is being worked on.**
 
-![Waffle Cards](http://i.imgur.com/rF8BMgQ.png)
+![Waffle Cards](http://i.imgur.com/5XAmNka.png)
 
 Cards also have a lot of metadata associated with them, like who is doing the work, how long it will take, and what type of work is it. 
 
